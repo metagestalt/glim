@@ -16,6 +16,34 @@ The catalog is published in [`skills/index.json`](skills/index.json).
   code quality, context gathering, human communication, programming, testing,
   documentation, and instruction maintenance.
 
+## Installing in a downstream project
+
+Vendor the skill into your repository under `.agents/skills/` so it travels
+with your code and can be reviewed and synced like any other project file:
+
+```sh
+mkdir -p .agents/skills/general
+curl -fsSL https://raw.githubusercontent.com/metagestalt/glim/main/skills/general/SKILL.md \
+  -o .agents/skills/general/SKILL.md
+```
+
+Add a short note right after the YAML front matter in the vendored
+`SKILL.md` to record where it came from and that it must stay in sync:
+
+```markdown
+<!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
+```
+
+Then reference it from your `AGENTS.md`:
+
+```markdown
+## General
+
+Read and follow the vendored [`general` agent skill](.agents/skills/general/SKILL.md)
+before working in this repository. It is synced from
+[`metagestalt/glim`](https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md).
+```
+
 ## Used by
 
 Downstream projects using the upstream `general` skill:
