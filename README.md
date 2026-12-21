@@ -18,6 +18,9 @@ The catalog is published in [`skills/index.json`](skills/index.json).
 
 ## Install
 
+How to install the skill into your project, so all project members can benefit
+from the same conventions.
+
 ### Use instructions
 
 Use this prompt command with your agent harness to let it install the file for
