@@ -18,8 +18,10 @@ The catalog is published in [`skills/index.json`](skills/index.json).
 
 ## Installing in a downstream project
 
-Vendor the skill into your repository under `.agents/skills/` so it travels
-with your code and can be reviewed and synced like any other project file:
+Pull the `general` agent skill from GitHub `metagestalt/glim` into
+`.agents/skills/general/SKILL.md`. Vendor the skill into your repository under
+`.agents/skills/` so it travels with your code and can be reviewed and synced
+like any other project file. For example:
 
 ```sh
 mkdir -p .agents/skills/general
