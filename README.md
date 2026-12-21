@@ -50,7 +50,14 @@ curl -fsSL https://raw.githubusercontent.com/metagestalt/glim/main/skills/genera
   -o .agents/skills/general/SKILL.md
 ```
 
-Then add the upstream note and `AGENTS.md` reference described above.
+Then add this note right after the YAML front matter in the vendored
+`SKILL.md`:
+
+```markdown
+<!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
+```
+
+Then reference it from your `AGENTS.md` as described above.
 
 ### Use the HTTP catalog
 
