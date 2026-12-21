@@ -24,11 +24,11 @@ Use this prompt command with your agent harness to let it install the file for
 you:
 
 ```text
-Pull the `general` agent skill from GitHub `metagestalt/glim` into `.agents/skills/general/SKILL.md`.
+Pull the `general` agent skill from GitHub `metagestalt/glim` into `.agents/skills/general/SKILL.md` and link back to the original source like "Vendored from ... Keep in sync with upstream.".
 ```
 
-Then add a short note right after the YAML front matter in the vendored
-`SKILL.md` to record where it came from and that it must stay in sync:
+The note right after the YAML front matter in the vendored `SKILL.md` can look
+like this:
 
 ```markdown
 <!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
