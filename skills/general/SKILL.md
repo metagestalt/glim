@@ -1,6 +1,6 @@
 ---
 name: general
-description: General guidelines for any software project: code quality, context gathering, human communication, programming, testing, documentation, and instruction maintenance. Use when writing code, reviewing changes, or maintaining a repository.
+description: "General guidelines for any software project: code quality, context gathering, human communication, programming, testing, documentation, and instruction maintenance. Use when writing code, reviewing changes, or maintaining a repository."
 license: MIT
 ---
 
