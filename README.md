@@ -16,27 +16,13 @@ The catalog is published in [`skills/index.json`](skills/index.json).
   code quality, context gathering, human communication, programming, testing,
   documentation, and instruction maintenance.
 
-## Installing in a downstream project
+## Install
 
-Pull the `general` agent skill from GitHub `metagestalt/glim` into
-`.agents/skills/general/SKILL.md`. Vendor the skill into your repository under
-`.agents/skills/` so it travels with your code and can be reviewed and synced
-like any other project file. For example:
+Install the skill into your project, so all project members can benefit from
+the same conventions.
 
-```sh
-mkdir -p .agents/skills/general
-curl -fsSL https://raw.githubusercontent.com/metagestalt/glim/main/skills/general/SKILL.md \
-  -o .agents/skills/general/SKILL.md
-```
-
-Add a short note right after the YAML front matter in the vendored
-`SKILL.md` to record where it came from and that it must stay in sync:
-
-```markdown
-<!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
-```
-
-Then reference it from your `AGENTS.md`:
+After installing a local copy using one of the vendoring methods below to make
+agents reliably load it, add this snippet to your `AGENTS.md` file:
 
 ```markdown
 ## General
@@ -46,10 +32,40 @@ before working in this repository. It is synced from
 [`metagestalt/glim`](https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md).
 ```
 
-### Using the HTTP catalog
+### Use instructions
+
+Use this prompt command with your agent harness to let it install the file for
+you:
+
+```text
+Pull the `general` agent skill from GitHub `metagestalt/glim` into
+`.agents/skills/general/SKILL.md` and link back to the original
+source like "<!-- Vendored from ... Keep in sync with upstream. -->".
+```
+
+### Use commands
+
+To vendor the skill into your repository manually, run:
+
+```sh
+mkdir -p .agents/skills/general
+curl -fsSL https://raw.githubusercontent.com/metagestalt/glim/main/skills/general/SKILL.md \
+  -o .agents/skills/general/SKILL.md
+```
+
+Then add this note right after the YAML front matter in the vendored
+`SKILL.md`:
+
+```markdown
+<!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
+```
+
+Then reference it from your `AGENTS.md` as described above.
+
+### Use the HTTP catalog
 
 Alternatively, load the skill directly from the published HTTP catalog instead
-of vendoring it. Add the catalog base URL to the `skills` array in your
+of installing a copy. Add the catalog base URL to the `skills` array in your
 `opencode.json` or `opencode.jsonc`:
 
 ```jsonc title="opencode.jsonc"
@@ -59,9 +75,12 @@ of vendoring it. Add the catalog base URL to the `skills` array in your
 }
 ```
 
+When using the HTTP catalog, OpenCode discovers the skill automatically, so no
+`AGENTS.md` reference is needed.
+
 ## Used by
 
-Downstream projects using the upstream `general` skill:
+Projects that use the `general` skill and contributed to it:
 
 - [beaker-backends/mongodb-gridfs-beaker](https://github.com/beaker-backends/mongodb-gridfs-beaker)
 - [daq-tools/kotori](https://github.com/daq-tools/kotori)
