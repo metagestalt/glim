@@ -24,7 +24,9 @@ Use this prompt command with your agent harness to let it install the file for
 you:
 
 ```text
-Pull the `general` agent skill from GitHub `metagestalt/glim` into `.agents/skills/general/SKILL.md` and link back to the original source like "Vendored from ... Keep in sync with upstream.".
+Pull the `general` agent skill from GitHub `metagestalt/glim` into
+`.agents/skills/general/SKILL.md` and link back to the original
+source like "<!-- Vendored from ... Keep in sync with upstream. -->".
 ```
 
 
