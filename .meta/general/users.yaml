@@ -1,0 +1,7 @@
+skill: general
+users:
+  - beaker-backends/mongodb-gridfs-beaker
+  - daq-tools/kotori
+  - ip-tools/patzilla
+  - ip-tools/python-epo-ops-client
+  - panodata/omniload

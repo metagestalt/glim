@@ -27,7 +27,7 @@ Downstream projects using the upstream `general` skill:
 - [panodata/omniload](https://github.com/panodata/omniload)
 
 The same list is tracked machine-readably in
-[`.meta/general/users.json`](.meta/general/users.json) to simplify later
+[`.meta/general/users.yaml`](.meta/general/users.yaml) to simplify later
 re-syncs. If your project uses a skill from this repository, add it to the
 list and send a patch—we would love to know.
 
