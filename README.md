@@ -22,7 +22,7 @@ How to install the skill into your project, so all project members can benefit
 from the same conventions.
 
 After following one of the installation methods below to make agents reliably
-load it, since not every agent harness follows Markdown links:
+load it, add this snippet to your `AGENTS.md` file:
 
 ```markdown
 ## General
