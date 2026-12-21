@@ -27,12 +27,6 @@ you:
 Pull the `general` agent skill from GitHub `metagestalt/glim` into `.agents/skills/general/SKILL.md` and link back to the original source like "Vendored from ... Keep in sync with upstream.".
 ```
 
-The note right after the YAML front matter in the vendored `SKILL.md` can look
-like this:
-
-```markdown
-<!-- Vendored from https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md. Keep in sync with upstream. -->
-```
 
 Reference it from your `AGENTS.md`:
 
