@@ -21,9 +21,8 @@ The catalog is published in [`skills/index.json`](skills/index.json).
 How to install the skill into your project, so all project members can benefit
 from the same conventions.
 
-After following one of the installation methods below, reference the skill from
-your `AGENTS.md` so agents reliably load it, since not every agent harness
-follows Markdown links:
+After following one of the installation methods below to make agents reliably
+load it, since not every agent harness follows Markdown links:
 
 ```markdown
 ## General
