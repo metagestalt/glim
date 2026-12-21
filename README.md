@@ -81,7 +81,7 @@ When using the HTTP catalog, OpenCode discovers the skill automatically, so no
 
 ## Used by
 
-Downstream projects using the upstream `general` skill:
+Projects that use the `general` skill and contributed to it:
 
 - [beaker-backends/mongodb-gridfs-beaker](https://github.com/beaker-backends/mongodb-gridfs-beaker)
 - [daq-tools/kotori](https://github.com/daq-tools/kotori)
