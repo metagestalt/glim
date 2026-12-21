@@ -46,6 +46,19 @@ before working in this repository. It is synced from
 [`metagestalt/glim`](https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md).
 ```
 
+### Using the HTTP catalog
+
+Alternatively, load the skill directly from the published HTTP catalog instead
+of vendoring it. Add the catalog base URL to the `skills` array in your
+`opencode.json` or `opencode.jsonc`:
+
+```jsonc title="opencode.jsonc"
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["https://raw.githubusercontent.com/metagestalt/glim/main/skills/"]
+}
+```
+
 ## Used by
 
 Downstream projects using the upstream `general` skill:
