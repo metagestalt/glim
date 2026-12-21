@@ -21,6 +21,18 @@ The catalog is published in [`skills/index.json`](skills/index.json).
 How to install the skill into your project, so all project members can benefit
 from the same conventions.
 
+After following one of the installation methods below, reference the skill from
+your `AGENTS.md` so agents reliably load it, since not every agent harness
+follows Markdown links:
+
+```markdown
+## General
+
+Read and follow the vendored [`general` agent skill](.agents/skills/general/SKILL.md)
+before working in this repository. It is synced from
+[`metagestalt/glim`](https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md).
+```
+
 ### Use instructions
 
 Use this prompt command with your agent harness to let it install the file for
@@ -30,17 +42,6 @@ you:
 Pull the `general` agent skill from GitHub `metagestalt/glim` into
 `.agents/skills/general/SKILL.md` and link back to the original
 source like "<!-- Vendored from ... Keep in sync with upstream. -->".
-```
-
-
-Reference it from your `AGENTS.md`:
-
-```markdown
-## General
-
-Read and follow the vendored [`general` agent skill](.agents/skills/general/SKILL.md)
-before working in this repository. It is synced from
-[`metagestalt/glim`](https://github.com/metagestalt/glim/blob/main/skills/general/SKILL.md).
 ```
 
 ### Use commands
@@ -74,6 +75,9 @@ of installing a copy. Add the catalog base URL to the `skills` array in your
   "skills": ["https://raw.githubusercontent.com/metagestalt/glim/main/skills/"]
 }
 ```
+
+When using the HTTP catalog, OpenCode discovers the skill automatically, so no
+`AGENTS.md` reference is needed.
 
 ## Used by
 
