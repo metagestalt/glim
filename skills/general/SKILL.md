@@ -114,7 +114,7 @@ Guidelines for any project.
   ## About
   A short description of the feature.
   ## Highlights
-  Very high-level items that outline the feature or its implementation.
+  Very high-level items that outline the feature or its implementation, when applicable.
   ## Details
   Any other details. For example, inline a summary of findings from the
   conversation that led to this PR.
