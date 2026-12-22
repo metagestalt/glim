@@ -68,6 +68,11 @@ Guidelines for any project.
   length has no strict limit, but keep it concise.
 - Don't put any references to GitHub issues or pull requests into commit
   messages. They create noise on relevant conversations.
+- Use such a signature at the end of the commit message, adjusted to the
+  model in use, separated by one blank line.
+  ```
+  Co-Authored-By: DeepSeek V4.1 Flash 1214 <noreply@deepseek.com>
+  ```
 - Add an entry to `CHANGELOG.md` under `## Unreleased` for features and
   important user-visible changes, adhering to the [Keep a Changelog] conventions.
   Prefix the past-tense summary with the affected area,
