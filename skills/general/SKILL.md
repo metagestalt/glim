@@ -39,32 +39,7 @@ Guidelines for any project.
 - Report only commands actually run and tests or runtime checks actually
   performed.
 
-#### Commits and changelog items
-
-- Use [Conventional Commits] for commit messages:
-  `type(scope): imperative summary`. Types include `feat`, `fix`, `chore`,
-  `docs`, `test`, `ci`, `build`, `perf`, and `refactor`; the scope names the
-  touched area, such as `api`, `cli`, `docs`, or `core`. Keep each commit
-  focused. Example:
-  ```
-  fix(api): report validation errors as ValidationError
-  ```
-- Commit message subject lines should be 50 characters or fewer (hard limit
-  around 72), with body lines wrapped at 72 characters. The total message
-  length has no strict limit, but keep it concise.
-- Add an entry to `CHANGELOG.md` under `## Unreleased` for features and
-  important user-visible changes, adhering to the [Keep a Changelog] conventions.
-  Prefix the past-tense summary with the affected area,
-  e.g. `Core: ...`, `SQL: ...`, `Oracle: ...`, `Masking: ...`, or
-  `Security: ...`; the list is not exhaustive. Do not add entries for minor
-  changes or refactorings, but _do_ add entries for bugfixes.
-  Keep changelog items lexically sorted per subgroup.
-  Example format:
-  ```
-  **Area:** Past-tense summary
-  ```
-
-#### Codeforge comms
+#### Jargon
 
 - When someone says "submit a patch", they usually mean "please commit,
   push, and create or update a PR".
@@ -77,6 +52,63 @@ Guidelines for any project.
 - When someone says "refresh GH-xxx", they usually mean "please rebase this
   PR's branch on top of the one it is stacked upon, resolve conflicts, and
   re-apply instructions from AGENTS.md and others".
+
+#### Commit messages and changelog items
+
+- Use [Conventional Commits] for commit messages:
+  `type(scope): imperative summary`. Types include `feat`, `fix`, `chore`,
+  `docs`, `test`, `ci`, `build`, `perf`, and `refactor`; the scope names the
+  touched area, such as `api`, `cli`, `docs`, or `core`. Keep each commit
+  focused. Example:
+  ```
+  fix(api): report validation errors as ValidationError
+  ```
+- Commit message subject lines should be 50 characters or fewer (hard limit
+  around 72), with body lines wrapped at 72 characters. The total message
+  length has no strict limit, but keep it concise.
+- Don't put any references to GitHub issues or pull requests into commit
+  messages. They create noise on relevant conversations.
+- Add an entry to `CHANGELOG.md` under `## Unreleased` for features and
+  important user-visible changes, adhering to the [Keep a Changelog] conventions.
+  Prefix the past-tense summary with the affected area,
+  e.g. `Core: ...`, `SQL: ...`, `Oracle: ...`, `Masking: ...`, or
+  `Security: ...`; the list is not exhaustive. Do not add entries for minor
+  changes or refactorings, but _do_ add entries for bugfixes.
+  Keep changelog items lexically sorted per subgroup.
+  Example format:
+  ```
+  **Area:** Past-tense summary
+  ```
+
+#### Templates
+
+- If you open a pull request, please use one of the following layouts.
+  When solving problems or fixing bugs, use:
+  ```markdown
+  ## Problem
+  Short summary of the problem or bug.
+  ## Solution
+  How the problem gets solved.
+  ## Details
+  Any other details. For example, inline a summary of findings from the
+  conversation that led to this PR.
+  ## References
+  - GH-xxx
+  ---
+  _Disclaimer_
+  ```
+  When adding features, use:
+  ```markdown
+  ## About
+  A short description of the feature.
+  ## Details
+  Any other details. For example, inline a summary of findings from the
+  conversation that led to this PR.
+  ## References
+  - GH-xxx
+  ---
+  _Disclaimer_
+  ```
 - End public-facing communications (replies, reviews, and PR descriptions)
   with an italic disclaimer.
   For a review, include the reviewed commit, model, and review scope when known.
@@ -94,31 +126,6 @@ Guidelines for any project.
   ```markdown
   direct, diff + codebase + tests + runtime + cross-validated: [validation-model]
   ```
-- If you open a pull request, please use one of the following layouts.
-  When solving problems or fixing bugs, use:
-  ```markdown
-  ## Problem
-  Short summary of the problem or bug.
-  ## Solution
-  How the problem gets solved.
-  ## Details
-  Any other details. For example, inline a summary of findings from the
-  conversation that led to this PR.
-  ## References
-  - GH-xxx
-  ```
-  When adding features, use:
-  ```markdown
-  ## About
-  A short description of the feature.
-  ## Details
-  Any other details. For example, inline a summary of findings from the
-  conversation that led to this PR.
-  ## References
-  - GH-xxx
-  ```
-- Don't put any references to GitHub issues or pull requests into commit
-  messages. They create noise on relevant conversations.
 
 ### Programming Anything
 
